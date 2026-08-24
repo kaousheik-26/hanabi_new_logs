@@ -1,0 +1,3 @@
+# no git-lfs; archives are plain gzip blobs
+*.tar.gz binary
+*.jsonl -text

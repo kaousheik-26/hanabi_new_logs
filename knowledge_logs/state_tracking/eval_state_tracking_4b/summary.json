@@ -1,0 +1,48 @@
+{
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "per_count": 30,
+  "summary": {
+    "nothink": {
+      "2": {
+        "n": 30,
+        "exact_match": 0.06666666666666667,
+        "card_acc": 0.58,
+        "parse_rate": 1.0,
+        "truncated": 0.0,
+        "mean_gen_tokens": 882.0
+      },
+      "3": {
+        "n": 30,
+        "exact_match": 0.1,
+        "card_acc": 0.6044444444444445,
+        "parse_rate": 1.0,
+        "truncated": 0.1,
+        "mean_gen_tokens": 1180.0666666666666
+      },
+      "4": {
+        "n": 30,
+        "exact_match": 0.03333333333333333,
+        "card_acc": 0.55,
+        "parse_rate": 0.9666666666666667,
+        "truncated": 0.06666666666666667,
+        "mean_gen_tokens": 897.8666666666667
+      },
+      "5": {
+        "n": 30,
+        "exact_match": 0.1,
+        "card_acc": 0.5759599332220368,
+        "parse_rate": 0.9666666666666667,
+        "truncated": 0.1,
+        "mean_gen_tokens": 1148.4666666666667
+      },
+      "all": {
+        "n": 120,
+        "exact_match": 0.075,
+        "card_acc": 0.5768179332968836,
+        "parse_rate": 0.9833333333333333,
+        "truncated": 0.06666666666666667,
+        "mean_gen_tokens": 1027.1
+      }
+    }
+  }
+}

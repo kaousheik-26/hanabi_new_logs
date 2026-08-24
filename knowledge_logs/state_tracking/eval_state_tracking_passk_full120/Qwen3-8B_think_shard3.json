@@ -1,0 +1,1864 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "mode": "think",
+  "n_samples": 160,
+  "max_tokens": 16384,
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "stats": {
+    "2": {
+      "n_prompts": 7,
+      "solved_at_least_once": 1.0,
+      "card_acc": 0.8841964285714287,
+      "pass@1": 0.4044642857142856,
+      "pass@16": 0.8946186469701224,
+      "pass@64": 0.9978300021724639
+    },
+    "3": {
+      "n_prompts": 8,
+      "solved_at_least_once": 1.0,
+      "card_acc": 0.8006770833333333,
+      "pass@1": 0.409375,
+      "pass@16": 0.7633624435727505,
+      "pass@64": 0.9193520855450167
+    },
+    "4": {
+      "n_prompts": 7,
+      "solved_at_least_once": 0.8571428571428571,
+      "card_acc": 0.6763392857142857,
+      "pass@1": 0.26339285714285715,
+      "pass@16": 0.5524729237551237,
+      "pass@64": 0.7846293596305326
+    },
+    "5": {
+      "n_prompts": 8,
+      "solved_at_least_once": 0.625,
+      "card_acc": 0.706953125,
+      "pass@1": 0.2828125,
+      "pass@16": 0.5197305318290774,
+      "pass@64": 0.6156734641924436
+    },
+    "all": {
+      "n_prompts": 30,
+      "solved_at_least_once": 0.8666666666666667,
+      "card_acc": 0.7661597222222223,
+      "pass@1": 0.34041666666666665,
+      "pass@16": 0.6798128266097115,
+      "pass@64": 0.8252473310173551
+    }
+  },
+  "per_prompt": [
+    {
+      "id": "seed1_run0.json_N2_turn34_P1",
+      "num_players": 2,
+      "turn": 34,
+      "n_correct": 15,
+      "card_acc": 0.899375,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.0,
+      "mean_gen_tokens": 5372.125
+    },
+    {
+      "id": "seed23_run0.json_N2_turn29_P1",
+      "num_players": 2,
+      "turn": 29,
+      "n_correct": 19,
+      "card_acc": 0.808125,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.0,
+      "mean_gen_tokens": 5866.6625
+    },
+    {
+      "id": "seed5_run0.json_N2_turn40_P0",
+      "num_players": 2,
+      "turn": 40,
+      "n_correct": 41,
+      "card_acc": 0.70625,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.0,
+      "mean_gen_tokens": 4504.3
+    },
+    {
+      "id": "seed13_run0.json_N2_turn5_P0",
+      "num_players": 2,
+      "turn": 5,
+      "n_correct": 91,
+      "card_acc": 0.915,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.0,
+      "mean_gen_tokens": 6168.6625
+    },
+    {
+      "id": "seed23_run0.json_N2_turn35_P1",
+      "num_players": 2,
+      "turn": 35,
+      "n_correct": 148,
+      "card_acc": 0.975625,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.0,
+      "mean_gen_tokens": 4211.075
+    },
+    {
+      "id": "seed5_run0.json_N2_turn10_P0",
+      "num_players": 2,
+      "turn": 10,
+      "n_correct": 131,
+      "card_acc": 0.981875,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.0,
+      "mean_gen_tokens": 6367.58125
+    },
+    {
+      "id": "seed3_run0.json_N2_turn30_P1",
+      "num_players": 2,
+      "turn": 30,
+      "n_correct": 8,
+      "card_acc": 0.903125,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.0,
+      "mean_gen_tokens": 6023.25
+    },
+    {
+      "id": "seed3_run0.json_N3_turn7_P2",
+      "num_players": 3,
+      "turn": 7,
+      "n_correct": 6,
+      "card_acc": 0.61625,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.0,
+      "mean_gen_tokens": 7476.53125
+    },
+    {
+      "id": "seed13_run0.json_N3_turn0_P2",
+      "num_players": 3,
+      "turn": 0,
+      "n_correct": 160,
+      "card_acc": 1.0,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.0,
+      "mean_gen_tokens": 977.76875
+    },
+    {
+      "id": "seed2_run0.json_N3_turn3_P1",
+      "num_players": 3,
+      "turn": 3,
+      "n_correct": 14,
+      "card_acc": 0.5620833333333334,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.0,
+      "mean_gen_tokens": 6823.5875
+    },
+    {
+      "id": "seed1_run0.json_N3_turn16_P0",
+      "num_players": 3,
+      "turn": 16,
+      "n_correct": 36,
+      "card_acc": 0.8904166666666666,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.0,
+      "mean_gen_tokens": 6390.75
+    },
+    {
+      "id": "seed7_run0.json_N3_turn35_P0",
+      "num_players": 3,
+      "turn": 35,
+      "n_correct": 134,
+      "card_acc": 0.9879166666666667,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.0,
+      "mean_gen_tokens": 7743.98125
+    },
+    {
+      "id": "seed7_run0.json_N3_turn0_P1",
+      "num_players": 3,
+      "turn": 0,
+      "n_correct": 160,
+      "card_acc": 1.0,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.0,
+      "mean_gen_tokens": 903.9125
+    },
+    {
+      "id": "seed23_run0.json_N3_turn26_P1",
+      "num_players": 3,
+      "turn": 26,
+      "n_correct": 13,
+      "card_acc": 0.8733333333333333,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.0,
+      "mean_gen_tokens": 5755.475
+    },
+    {
+      "id": "seed1_run0.json_N3_turn9_P2",
+      "num_players": 3,
+      "turn": 9,
+      "n_correct": 1,
+      "card_acc": 0.47541666666666665,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.0,
+      "mean_gen_tokens": 8385.73125
+    },
+    {
+      "id": "seed5_run0.json_N4_turn43_P3",
+      "num_players": 4,
+      "turn": 43,
+      "n_correct": 2,
+      "card_acc": 0.47109375,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.0,
+      "mean_gen_tokens": 7536.8875
+    },
+    {
+      "id": "seed7_run0.json_N4_turn43_P2",
+      "num_players": 4,
+      "turn": 43,
+      "n_correct": 0,
+      "card_acc": 0.407421875,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.0,
+      "mean_gen_tokens": 7496.175
+    },
+    {
+      "id": "seed3_run0.json_N4_turn15_P0",
+      "num_players": 4,
+      "turn": 15,
+      "n_correct": 106,
+      "card_acc": 0.949609375,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.0,
+      "mean_gen_tokens": 6710.41875
+    },
+    {
+      "id": "seed23_run0.json_N4_turn21_P3",
+      "num_players": 4,
+      "turn": 21,
+      "n_correct": 5,
+      "card_acc": 0.630078125,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.0,
+      "mean_gen_tokens": 7437.1875
+    },
+    {
+      "id": "seed19_run0.json_N4_turn0_P3",
+      "num_players": 4,
+      "turn": 0,
+      "n_correct": 160,
+      "card_acc": 1.0,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.0,
+      "mean_gen_tokens": 1136.525
+    },
+    {
+      "id": "seed7_run0.json_N4_turn52_P0",
+      "num_players": 4,
+      "turn": 52,
+      "n_correct": 17,
+      "card_acc": 0.78984375,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.0,
+      "mean_gen_tokens": 8063.84375
+    },
+    {
+      "id": "seed13_run0.json_N4_turn36_P1",
+      "num_players": 4,
+      "turn": 36,
+      "n_correct": 5,
+      "card_acc": 0.486328125,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.0,
+      "mean_gen_tokens": 9174.81875
+    },
+    {
+      "id": "seed13_run0.json_N5_turn35_P3",
+      "num_players": 5,
+      "turn": 35,
+      "n_correct": 17,
+      "card_acc": 0.795,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.0,
+      "mean_gen_tokens": 8068.3125
+    },
+    {
+      "id": "seed1_run0.json_N5_turn0_P4",
+      "num_players": 5,
+      "turn": 0,
+      "n_correct": 160,
+      "card_acc": 1.0,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.0,
+      "mean_gen_tokens": 1188.4875
+    },
+    {
+      "id": "seed7_run0.json_N5_turn9_P4",
+      "num_players": 5,
+      "turn": 9,
+      "n_correct": 0,
+      "card_acc": 0.540625,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.0,
+      "mean_gen_tokens": 7081.025
+    },
+    {
+      "id": "seed1_run0.json_N5_turn0_P2",
+      "num_players": 5,
+      "turn": 0,
+      "n_correct": 160,
+      "card_acc": 1.0,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.0,
+      "mean_gen_tokens": 1284.5125
+    },
+    {
+      "id": "seed7_run0.json_N5_turn34_P4",
+      "num_players": 5,
+      "turn": 34,
+      "n_correct": 20,
+      "card_acc": 0.7759375,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.0,
+      "mean_gen_tokens": 8863.225
+    },
+    {
+      "id": "seed7_run0.json_N5_turn13_P3",
+      "num_players": 5,
+      "turn": 13,
+      "n_correct": 0,
+      "card_acc": 0.5046875,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.0,
+      "mean_gen_tokens": 9024.41875
+    },
+    {
+      "id": "seed7_run0.json_N5_turn26_P1",
+      "num_players": 5,
+      "turn": 26,
+      "n_correct": 5,
+      "card_acc": 0.635,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.0,
+      "mean_gen_tokens": 8423.7875
+    },
+    {
+      "id": "seed11_run0.json_N5_turn24_P3",
+      "num_players": 5,
+      "turn": 24,
+      "n_correct": 0,
+      "card_acc": 0.404375,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.0,
+      "mean_gen_tokens": 9532.4375
+    }
+  ],
+  "history": {
+    "32": [
+      {
+        "id": "seed1_run0.json_N2_turn34_P1",
+        "num_players": 2,
+        "turn": 34,
+        "n_correct": 3,
+        "card_acc": 0.8875,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 5074.625
+      },
+      {
+        "id": "seed23_run0.json_N2_turn29_P1",
+        "num_players": 2,
+        "turn": 29,
+        "n_correct": 2,
+        "card_acc": 0.809375,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 5840.15625
+      },
+      {
+        "id": "seed5_run0.json_N2_turn40_P0",
+        "num_players": 2,
+        "turn": 40,
+        "n_correct": 8,
+        "card_acc": 0.7,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 4229.75
+      },
+      {
+        "id": "seed13_run0.json_N2_turn5_P0",
+        "num_players": 2,
+        "turn": 5,
+        "n_correct": 18,
+        "card_acc": 0.93125,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 6343.28125
+      },
+      {
+        "id": "seed23_run0.json_N2_turn35_P1",
+        "num_players": 2,
+        "turn": 35,
+        "n_correct": 31,
+        "card_acc": 0.975,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 4387.4375
+      },
+      {
+        "id": "seed5_run0.json_N2_turn10_P0",
+        "num_players": 2,
+        "turn": 10,
+        "n_correct": 28,
+        "card_acc": 0.9875,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 6609.71875
+      },
+      {
+        "id": "seed3_run0.json_N2_turn30_P1",
+        "num_players": 2,
+        "turn": 30,
+        "n_correct": 1,
+        "card_acc": 0.903125,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 6033.0
+      },
+      {
+        "id": "seed3_run0.json_N3_turn7_P2",
+        "num_players": 3,
+        "turn": 7,
+        "n_correct": 2,
+        "card_acc": 0.6583333333333333,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 7610.59375
+      },
+      {
+        "id": "seed13_run0.json_N3_turn0_P2",
+        "num_players": 3,
+        "turn": 0,
+        "n_correct": 32,
+        "card_acc": 1.0,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 997.03125
+      },
+      {
+        "id": "seed2_run0.json_N3_turn3_P1",
+        "num_players": 3,
+        "turn": 3,
+        "n_correct": 3,
+        "card_acc": 0.6041666666666666,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 7090.09375
+      },
+      {
+        "id": "seed1_run0.json_N3_turn16_P0",
+        "num_players": 3,
+        "turn": 16,
+        "n_correct": 9,
+        "card_acc": 0.90625,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 6436.75
+      },
+      {
+        "id": "seed7_run0.json_N3_turn35_P0",
+        "num_players": 3,
+        "turn": 35,
+        "n_correct": 27,
+        "card_acc": 0.9895833333333334,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 7959.75
+      },
+      {
+        "id": "seed7_run0.json_N3_turn0_P1",
+        "num_players": 3,
+        "turn": 0,
+        "n_correct": 32,
+        "card_acc": 1.0,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 881.15625
+      },
+      {
+        "id": "seed23_run0.json_N3_turn26_P1",
+        "num_players": 3,
+        "turn": 26,
+        "n_correct": 3,
+        "card_acc": 0.8791666666666667,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 5819.125
+      },
+      {
+        "id": "seed1_run0.json_N3_turn9_P2",
+        "num_players": 3,
+        "turn": 9,
+        "n_correct": 0,
+        "card_acc": 0.4708333333333333,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 8970.4375
+      },
+      {
+        "id": "seed5_run0.json_N4_turn43_P3",
+        "num_players": 4,
+        "turn": 43,
+        "n_correct": 0,
+        "card_acc": 0.490234375,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 7455.65625
+      },
+      {
+        "id": "seed7_run0.json_N4_turn43_P2",
+        "num_players": 4,
+        "turn": 43,
+        "n_correct": 0,
+        "card_acc": 0.34765625,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 7248.46875
+      },
+      {
+        "id": "seed3_run0.json_N4_turn15_P0",
+        "num_players": 4,
+        "turn": 15,
+        "n_correct": 21,
+        "card_acc": 0.958984375,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 6800.90625
+      },
+      {
+        "id": "seed23_run0.json_N4_turn21_P3",
+        "num_players": 4,
+        "turn": 21,
+        "n_correct": 1,
+        "card_acc": 0.6171875,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 7644.34375
+      },
+      {
+        "id": "seed19_run0.json_N4_turn0_P3",
+        "num_players": 4,
+        "turn": 0,
+        "n_correct": 32,
+        "card_acc": 1.0,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 1222.84375
+      },
+      {
+        "id": "seed7_run0.json_N4_turn52_P0",
+        "num_players": 4,
+        "turn": 52,
+        "n_correct": 1,
+        "card_acc": 0.76953125,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 7887.5625
+      },
+      {
+        "id": "seed13_run0.json_N4_turn36_P1",
+        "num_players": 4,
+        "turn": 36,
+        "n_correct": 2,
+        "card_acc": 0.439453125,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 9378.4375
+      },
+      {
+        "id": "seed13_run0.json_N5_turn35_P3",
+        "num_players": 5,
+        "turn": 35,
+        "n_correct": 4,
+        "card_acc": 0.78125,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 7727.9375
+      },
+      {
+        "id": "seed1_run0.json_N5_turn0_P4",
+        "num_players": 5,
+        "turn": 0,
+        "n_correct": 32,
+        "card_acc": 1.0,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 1192.25
+      },
+      {
+        "id": "seed7_run0.json_N5_turn9_P4",
+        "num_players": 5,
+        "turn": 9,
+        "n_correct": 0,
+        "card_acc": 0.55625,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 6942.09375
+      },
+      {
+        "id": "seed1_run0.json_N5_turn0_P2",
+        "num_players": 5,
+        "turn": 0,
+        "n_correct": 32,
+        "card_acc": 1.0,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 1306.125
+      },
+      {
+        "id": "seed7_run0.json_N5_turn34_P4",
+        "num_players": 5,
+        "turn": 34,
+        "n_correct": 6,
+        "card_acc": 0.76875,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 8765.59375
+      },
+      {
+        "id": "seed7_run0.json_N5_turn13_P3",
+        "num_players": 5,
+        "turn": 13,
+        "n_correct": 0,
+        "card_acc": 0.5078125,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 8565.4375
+      },
+      {
+        "id": "seed7_run0.json_N5_turn26_P1",
+        "num_players": 5,
+        "turn": 26,
+        "n_correct": 0,
+        "card_acc": 0.615625,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 8433.4375
+      },
+      {
+        "id": "seed11_run0.json_N5_turn24_P3",
+        "num_players": 5,
+        "turn": 24,
+        "n_correct": 0,
+        "card_acc": 0.3984375,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 9275.84375
+      }
+    ],
+    "64": [
+      {
+        "id": "seed1_run0.json_N2_turn34_P1",
+        "num_players": 2,
+        "turn": 34,
+        "n_correct": 7,
+        "card_acc": 0.8953125,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 5387.46875
+      },
+      {
+        "id": "seed23_run0.json_N2_turn29_P1",
+        "num_players": 2,
+        "turn": 29,
+        "n_correct": 6,
+        "card_acc": 0.8046875,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 5894.96875
+      },
+      {
+        "id": "seed5_run0.json_N2_turn40_P0",
+        "num_players": 2,
+        "turn": 40,
+        "n_correct": 16,
+        "card_acc": 0.703125,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 4423.203125
+      },
+      {
+        "id": "seed13_run0.json_N2_turn5_P0",
+        "num_players": 2,
+        "turn": 5,
+        "n_correct": 38,
+        "card_acc": 0.925,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 6251.328125
+      },
+      {
+        "id": "seed23_run0.json_N2_turn35_P1",
+        "num_players": 2,
+        "turn": 35,
+        "n_correct": 62,
+        "card_acc": 0.98125,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 4230.59375
+      },
+      {
+        "id": "seed5_run0.json_N2_turn10_P0",
+        "num_players": 2,
+        "turn": 10,
+        "n_correct": 53,
+        "card_acc": 0.9828125,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 6316.953125
+      },
+      {
+        "id": "seed3_run0.json_N2_turn30_P1",
+        "num_players": 2,
+        "turn": 30,
+        "n_correct": 3,
+        "card_acc": 0.903125,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 6138.21875
+      },
+      {
+        "id": "seed3_run0.json_N3_turn7_P2",
+        "num_players": 3,
+        "turn": 7,
+        "n_correct": 4,
+        "card_acc": 0.61875,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 7352.65625
+      },
+      {
+        "id": "seed13_run0.json_N3_turn0_P2",
+        "num_players": 3,
+        "turn": 0,
+        "n_correct": 64,
+        "card_acc": 1.0,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 982.234375
+      },
+      {
+        "id": "seed2_run0.json_N3_turn3_P1",
+        "num_players": 3,
+        "turn": 3,
+        "n_correct": 5,
+        "card_acc": 0.5697916666666667,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 6870.46875
+      },
+      {
+        "id": "seed1_run0.json_N3_turn16_P0",
+        "num_players": 3,
+        "turn": 16,
+        "n_correct": 17,
+        "card_acc": 0.8979166666666667,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 6434.421875
+      },
+      {
+        "id": "seed7_run0.json_N3_turn35_P0",
+        "num_players": 3,
+        "turn": 35,
+        "n_correct": 57,
+        "card_acc": 0.9927083333333333,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 7905.125
+      },
+      {
+        "id": "seed7_run0.json_N3_turn0_P1",
+        "num_players": 3,
+        "turn": 0,
+        "n_correct": 64,
+        "card_acc": 1.0,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 858.53125
+      },
+      {
+        "id": "seed23_run0.json_N3_turn26_P1",
+        "num_players": 3,
+        "turn": 26,
+        "n_correct": 5,
+        "card_acc": 0.8760416666666667,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 5836.75
+      },
+      {
+        "id": "seed1_run0.json_N3_turn9_P2",
+        "num_players": 3,
+        "turn": 9,
+        "n_correct": 0,
+        "card_acc": 0.47708333333333336,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 8536.265625
+      },
+      {
+        "id": "seed5_run0.json_N4_turn43_P3",
+        "num_players": 4,
+        "turn": 43,
+        "n_correct": 0,
+        "card_acc": 0.4892578125,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 7442.09375
+      },
+      {
+        "id": "seed7_run0.json_N4_turn43_P2",
+        "num_players": 4,
+        "turn": 43,
+        "n_correct": 0,
+        "card_acc": 0.38671875,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 7194.109375
+      },
+      {
+        "id": "seed3_run0.json_N4_turn15_P0",
+        "num_players": 4,
+        "turn": 15,
+        "n_correct": 46,
+        "card_acc": 0.95703125,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 6837.890625
+      },
+      {
+        "id": "seed23_run0.json_N4_turn21_P3",
+        "num_players": 4,
+        "turn": 21,
+        "n_correct": 4,
+        "card_acc": 0.6318359375,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 7683.671875
+      },
+      {
+        "id": "seed19_run0.json_N4_turn0_P3",
+        "num_players": 4,
+        "turn": 0,
+        "n_correct": 64,
+        "card_acc": 1.0,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 1156.484375
+      },
+      {
+        "id": "seed7_run0.json_N4_turn52_P0",
+        "num_players": 4,
+        "turn": 52,
+        "n_correct": 6,
+        "card_acc": 0.7919921875,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 7956.828125
+      },
+      {
+        "id": "seed13_run0.json_N4_turn36_P1",
+        "num_players": 4,
+        "turn": 36,
+        "n_correct": 2,
+        "card_acc": 0.4638671875,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 9312.875
+      },
+      {
+        "id": "seed13_run0.json_N5_turn35_P3",
+        "num_players": 5,
+        "turn": 35,
+        "n_correct": 7,
+        "card_acc": 0.79140625,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 7987.890625
+      },
+      {
+        "id": "seed1_run0.json_N5_turn0_P4",
+        "num_players": 5,
+        "turn": 0,
+        "n_correct": 64,
+        "card_acc": 1.0,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 1215.140625
+      },
+      {
+        "id": "seed7_run0.json_N5_turn9_P4",
+        "num_players": 5,
+        "turn": 9,
+        "n_correct": 0,
+        "card_acc": 0.5484375,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 6950.90625
+      },
+      {
+        "id": "seed1_run0.json_N5_turn0_P2",
+        "num_players": 5,
+        "turn": 0,
+        "n_correct": 64,
+        "card_acc": 1.0,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 1288.390625
+      },
+      {
+        "id": "seed7_run0.json_N5_turn34_P4",
+        "num_players": 5,
+        "turn": 34,
+        "n_correct": 8,
+        "card_acc": 0.77734375,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 9083.203125
+      },
+      {
+        "id": "seed7_run0.json_N5_turn13_P3",
+        "num_players": 5,
+        "turn": 13,
+        "n_correct": 0,
+        "card_acc": 0.50078125,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 8808.90625
+      },
+      {
+        "id": "seed7_run0.json_N5_turn26_P1",
+        "num_players": 5,
+        "turn": 26,
+        "n_correct": 2,
+        "card_acc": 0.640625,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 8501.984375
+      },
+      {
+        "id": "seed11_run0.json_N5_turn24_P3",
+        "num_players": 5,
+        "turn": 24,
+        "n_correct": 0,
+        "card_acc": 0.40703125,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 9566.53125
+      }
+    ],
+    "96": [
+      {
+        "id": "seed1_run0.json_N2_turn34_P1",
+        "num_players": 2,
+        "turn": 34,
+        "n_correct": 8,
+        "card_acc": 0.896875,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 5361.541666666667
+      },
+      {
+        "id": "seed23_run0.json_N2_turn29_P1",
+        "num_players": 2,
+        "turn": 29,
+        "n_correct": 10,
+        "card_acc": 0.8052083333333333,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 5942.208333333333
+      },
+      {
+        "id": "seed5_run0.json_N2_turn40_P0",
+        "num_players": 2,
+        "turn": 40,
+        "n_correct": 24,
+        "card_acc": 0.7052083333333333,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 4472.46875
+      },
+      {
+        "id": "seed13_run0.json_N2_turn5_P0",
+        "num_players": 2,
+        "turn": 5,
+        "n_correct": 57,
+        "card_acc": 0.91875,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 6133.822916666667
+      },
+      {
+        "id": "seed23_run0.json_N2_turn35_P1",
+        "num_players": 2,
+        "turn": 35,
+        "n_correct": 90,
+        "card_acc": 0.9760416666666667,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 4217.65625
+      },
+      {
+        "id": "seed5_run0.json_N2_turn10_P0",
+        "num_players": 2,
+        "turn": 10,
+        "n_correct": 76,
+        "card_acc": 0.9791666666666666,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 6328.5
+      },
+      {
+        "id": "seed3_run0.json_N2_turn30_P1",
+        "num_players": 2,
+        "turn": 30,
+        "n_correct": 6,
+        "card_acc": 0.9041666666666667,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 5939.5625
+      },
+      {
+        "id": "seed3_run0.json_N3_turn7_P2",
+        "num_players": 3,
+        "turn": 7,
+        "n_correct": 4,
+        "card_acc": 0.6256944444444444,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 7451.072916666667
+      },
+      {
+        "id": "seed13_run0.json_N3_turn0_P2",
+        "num_players": 3,
+        "turn": 0,
+        "n_correct": 96,
+        "card_acc": 1.0,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 997.0104166666666
+      },
+      {
+        "id": "seed2_run0.json_N3_turn3_P1",
+        "num_players": 3,
+        "turn": 3,
+        "n_correct": 9,
+        "card_acc": 0.5701388888888889,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 6880.364583333333
+      },
+      {
+        "id": "seed1_run0.json_N3_turn16_P0",
+        "num_players": 3,
+        "turn": 16,
+        "n_correct": 25,
+        "card_acc": 0.8868055555555555,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 6413.583333333333
+      },
+      {
+        "id": "seed7_run0.json_N3_turn35_P0",
+        "num_players": 3,
+        "turn": 35,
+        "n_correct": 82,
+        "card_acc": 0.9902777777777778,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 7790.770833333333
+      },
+      {
+        "id": "seed7_run0.json_N3_turn0_P1",
+        "num_players": 3,
+        "turn": 0,
+        "n_correct": 96,
+        "card_acc": 1.0,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 876.1145833333334
+      },
+      {
+        "id": "seed23_run0.json_N3_turn26_P1",
+        "num_players": 3,
+        "turn": 26,
+        "n_correct": 7,
+        "card_acc": 0.875,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 5730.302083333333
+      },
+      {
+        "id": "seed1_run0.json_N3_turn9_P2",
+        "num_players": 3,
+        "turn": 9,
+        "n_correct": 1,
+        "card_acc": 0.48541666666666666,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 8350.135416666666
+      },
+      {
+        "id": "seed5_run0.json_N4_turn43_P3",
+        "num_players": 4,
+        "turn": 43,
+        "n_correct": 0,
+        "card_acc": 0.4713541666666667,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 7535.427083333333
+      },
+      {
+        "id": "seed7_run0.json_N4_turn43_P2",
+        "num_players": 4,
+        "turn": 43,
+        "n_correct": 0,
+        "card_acc": 0.40234375,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 7374.177083333333
+      },
+      {
+        "id": "seed3_run0.json_N4_turn15_P0",
+        "num_players": 4,
+        "turn": 15,
+        "n_correct": 64,
+        "card_acc": 0.9518229166666666,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 6738.604166666667
+      },
+      {
+        "id": "seed23_run0.json_N4_turn21_P3",
+        "num_players": 4,
+        "turn": 21,
+        "n_correct": 4,
+        "card_acc": 0.6302083333333334,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 7660.0
+      },
+      {
+        "id": "seed19_run0.json_N4_turn0_P3",
+        "num_players": 4,
+        "turn": 0,
+        "n_correct": 96,
+        "card_acc": 1.0,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 1141.3229166666667
+      },
+      {
+        "id": "seed7_run0.json_N4_turn52_P0",
+        "num_players": 4,
+        "turn": 52,
+        "n_correct": 9,
+        "card_acc": 0.7877604166666666,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 7943.479166666667
+      },
+      {
+        "id": "seed13_run0.json_N4_turn36_P1",
+        "num_players": 4,
+        "turn": 36,
+        "n_correct": 3,
+        "card_acc": 0.5026041666666666,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 9190.791666666666
+      },
+      {
+        "id": "seed13_run0.json_N5_turn35_P3",
+        "num_players": 5,
+        "turn": 35,
+        "n_correct": 12,
+        "card_acc": 0.7880208333333333,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 8122.09375
+      },
+      {
+        "id": "seed1_run0.json_N5_turn0_P4",
+        "num_players": 5,
+        "turn": 0,
+        "n_correct": 96,
+        "card_acc": 1.0,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 1193.9583333333333
+      },
+      {
+        "id": "seed7_run0.json_N5_turn9_P4",
+        "num_players": 5,
+        "turn": 9,
+        "n_correct": 0,
+        "card_acc": 0.5385416666666667,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 7034.427083333333
+      },
+      {
+        "id": "seed1_run0.json_N5_turn0_P2",
+        "num_players": 5,
+        "turn": 0,
+        "n_correct": 96,
+        "card_acc": 1.0,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 1292.0416666666667
+      },
+      {
+        "id": "seed7_run0.json_N5_turn34_P4",
+        "num_players": 5,
+        "turn": 34,
+        "n_correct": 14,
+        "card_acc": 0.7859375,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 9005.604166666666
+      },
+      {
+        "id": "seed7_run0.json_N5_turn13_P3",
+        "num_players": 5,
+        "turn": 13,
+        "n_correct": 0,
+        "card_acc": 0.5083333333333333,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 8905.4375
+      },
+      {
+        "id": "seed7_run0.json_N5_turn26_P1",
+        "num_players": 5,
+        "turn": 26,
+        "n_correct": 3,
+        "card_acc": 0.6265625,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 8434.010416666666
+      },
+      {
+        "id": "seed11_run0.json_N5_turn24_P3",
+        "num_players": 5,
+        "turn": 24,
+        "n_correct": 0,
+        "card_acc": 0.4010416666666667,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 9465.072916666666
+      }
+    ],
+    "128": [
+      {
+        "id": "seed1_run0.json_N2_turn34_P1",
+        "num_players": 2,
+        "turn": 34,
+        "n_correct": 11,
+        "card_acc": 0.8984375,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 5326.53125
+      },
+      {
+        "id": "seed23_run0.json_N2_turn29_P1",
+        "num_players": 2,
+        "turn": 29,
+        "n_correct": 15,
+        "card_acc": 0.8046875,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 5889.90625
+      },
+      {
+        "id": "seed5_run0.json_N2_turn40_P0",
+        "num_players": 2,
+        "turn": 40,
+        "n_correct": 33,
+        "card_acc": 0.70703125,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 4462.265625
+      },
+      {
+        "id": "seed13_run0.json_N2_turn5_P0",
+        "num_players": 2,
+        "turn": 5,
+        "n_correct": 72,
+        "card_acc": 0.91484375,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 6180.3125
+      },
+      {
+        "id": "seed23_run0.json_N2_turn35_P1",
+        "num_players": 2,
+        "turn": 35,
+        "n_correct": 119,
+        "card_acc": 0.971875,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 4219.0
+      },
+      {
+        "id": "seed5_run0.json_N2_turn10_P0",
+        "num_players": 2,
+        "turn": 10,
+        "n_correct": 103,
+        "card_acc": 0.98046875,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 6354.7265625
+      },
+      {
+        "id": "seed3_run0.json_N2_turn30_P1",
+        "num_players": 2,
+        "turn": 30,
+        "n_correct": 6,
+        "card_acc": 0.903125,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 5935.296875
+      },
+      {
+        "id": "seed3_run0.json_N3_turn7_P2",
+        "num_players": 3,
+        "turn": 7,
+        "n_correct": 5,
+        "card_acc": 0.6145833333333334,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 7451.0078125
+      },
+      {
+        "id": "seed13_run0.json_N3_turn0_P2",
+        "num_players": 3,
+        "turn": 0,
+        "n_correct": 128,
+        "card_acc": 1.0,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 976.390625
+      },
+      {
+        "id": "seed2_run0.json_N3_turn3_P1",
+        "num_players": 3,
+        "turn": 3,
+        "n_correct": 10,
+        "card_acc": 0.5604166666666667,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 6836.3828125
+      },
+      {
+        "id": "seed1_run0.json_N3_turn16_P0",
+        "num_players": 3,
+        "turn": 16,
+        "n_correct": 30,
+        "card_acc": 0.8875,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 6360.4609375
+      },
+      {
+        "id": "seed7_run0.json_N3_turn35_P0",
+        "num_players": 3,
+        "turn": 35,
+        "n_correct": 107,
+        "card_acc": 0.9875,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 7746.7578125
+      },
+      {
+        "id": "seed7_run0.json_N3_turn0_P1",
+        "num_players": 3,
+        "turn": 0,
+        "n_correct": 128,
+        "card_acc": 1.0,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 892.421875
+      },
+      {
+        "id": "seed23_run0.json_N3_turn26_P1",
+        "num_players": 3,
+        "turn": 26,
+        "n_correct": 10,
+        "card_acc": 0.875,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 5745.6953125
+      },
+      {
+        "id": "seed1_run0.json_N3_turn9_P2",
+        "num_players": 3,
+        "turn": 9,
+        "n_correct": 1,
+        "card_acc": 0.4828125,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 8420.9140625
+      },
+      {
+        "id": "seed5_run0.json_N4_turn43_P3",
+        "num_players": 4,
+        "turn": 43,
+        "n_correct": 2,
+        "card_acc": 0.47509765625,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 7494.7734375
+      },
+      {
+        "id": "seed7_run0.json_N4_turn43_P2",
+        "num_players": 4,
+        "turn": 43,
+        "n_correct": 0,
+        "card_acc": 0.4033203125,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 7486.5625
+      },
+      {
+        "id": "seed3_run0.json_N4_turn15_P0",
+        "num_players": 4,
+        "turn": 15,
+        "n_correct": 86,
+        "card_acc": 0.951171875,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 6772.8671875
+      },
+      {
+        "id": "seed23_run0.json_N4_turn21_P3",
+        "num_players": 4,
+        "turn": 21,
+        "n_correct": 5,
+        "card_acc": 0.63818359375,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 7492.453125
+      },
+      {
+        "id": "seed19_run0.json_N4_turn0_P3",
+        "num_players": 4,
+        "turn": 0,
+        "n_correct": 128,
+        "card_acc": 1.0,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 1133.3828125
+      },
+      {
+        "id": "seed7_run0.json_N4_turn52_P0",
+        "num_players": 4,
+        "turn": 52,
+        "n_correct": 13,
+        "card_acc": 0.7890625,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 8003.3359375
+      },
+      {
+        "id": "seed13_run0.json_N4_turn36_P1",
+        "num_players": 4,
+        "turn": 36,
+        "n_correct": 5,
+        "card_acc": 0.48779296875,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 9210.0703125
+      },
+      {
+        "id": "seed13_run0.json_N5_turn35_P3",
+        "num_players": 5,
+        "turn": 35,
+        "n_correct": 13,
+        "card_acc": 0.7890625,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 8063.28125
+      },
+      {
+        "id": "seed1_run0.json_N5_turn0_P4",
+        "num_players": 5,
+        "turn": 0,
+        "n_correct": 128,
+        "card_acc": 1.0,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 1191.109375
+      },
+      {
+        "id": "seed7_run0.json_N5_turn9_P4",
+        "num_players": 5,
+        "turn": 9,
+        "n_correct": 0,
+        "card_acc": 0.540234375,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 7044.2109375
+      },
+      {
+        "id": "seed1_run0.json_N5_turn0_P2",
+        "num_players": 5,
+        "turn": 0,
+        "n_correct": 128,
+        "card_acc": 1.0,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 1291.3203125
+      },
+      {
+        "id": "seed7_run0.json_N5_turn34_P4",
+        "num_players": 5,
+        "turn": 34,
+        "n_correct": 16,
+        "card_acc": 0.77421875,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 8880.6796875
+      },
+      {
+        "id": "seed7_run0.json_N5_turn13_P3",
+        "num_players": 5,
+        "turn": 13,
+        "n_correct": 0,
+        "card_acc": 0.5078125,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 8943.296875
+      },
+      {
+        "id": "seed7_run0.json_N5_turn26_P1",
+        "num_players": 5,
+        "turn": 26,
+        "n_correct": 3,
+        "card_acc": 0.637109375,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 8472.3125
+      },
+      {
+        "id": "seed11_run0.json_N5_turn24_P3",
+        "num_players": 5,
+        "turn": 24,
+        "n_correct": 0,
+        "card_acc": 0.401171875,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 9442.84375
+      }
+    ],
+    "160": [
+      {
+        "id": "seed1_run0.json_N2_turn34_P1",
+        "num_players": 2,
+        "turn": 34,
+        "n_correct": 15,
+        "card_acc": 0.899375,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 5372.125
+      },
+      {
+        "id": "seed23_run0.json_N2_turn29_P1",
+        "num_players": 2,
+        "turn": 29,
+        "n_correct": 19,
+        "card_acc": 0.808125,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 5866.6625
+      },
+      {
+        "id": "seed5_run0.json_N2_turn40_P0",
+        "num_players": 2,
+        "turn": 40,
+        "n_correct": 41,
+        "card_acc": 0.70625,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 4504.3
+      },
+      {
+        "id": "seed13_run0.json_N2_turn5_P0",
+        "num_players": 2,
+        "turn": 5,
+        "n_correct": 91,
+        "card_acc": 0.915,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 6168.6625
+      },
+      {
+        "id": "seed23_run0.json_N2_turn35_P1",
+        "num_players": 2,
+        "turn": 35,
+        "n_correct": 148,
+        "card_acc": 0.975625,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 4211.075
+      },
+      {
+        "id": "seed5_run0.json_N2_turn10_P0",
+        "num_players": 2,
+        "turn": 10,
+        "n_correct": 131,
+        "card_acc": 0.981875,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 6367.58125
+      },
+      {
+        "id": "seed3_run0.json_N2_turn30_P1",
+        "num_players": 2,
+        "turn": 30,
+        "n_correct": 8,
+        "card_acc": 0.903125,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 6023.25
+      },
+      {
+        "id": "seed3_run0.json_N3_turn7_P2",
+        "num_players": 3,
+        "turn": 7,
+        "n_correct": 6,
+        "card_acc": 0.61625,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 7476.53125
+      },
+      {
+        "id": "seed13_run0.json_N3_turn0_P2",
+        "num_players": 3,
+        "turn": 0,
+        "n_correct": 160,
+        "card_acc": 1.0,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 977.76875
+      },
+      {
+        "id": "seed2_run0.json_N3_turn3_P1",
+        "num_players": 3,
+        "turn": 3,
+        "n_correct": 14,
+        "card_acc": 0.5620833333333334,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 6823.5875
+      },
+      {
+        "id": "seed1_run0.json_N3_turn16_P0",
+        "num_players": 3,
+        "turn": 16,
+        "n_correct": 36,
+        "card_acc": 0.8904166666666666,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 6390.75
+      },
+      {
+        "id": "seed7_run0.json_N3_turn35_P0",
+        "num_players": 3,
+        "turn": 35,
+        "n_correct": 134,
+        "card_acc": 0.9879166666666667,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 7743.98125
+      },
+      {
+        "id": "seed7_run0.json_N3_turn0_P1",
+        "num_players": 3,
+        "turn": 0,
+        "n_correct": 160,
+        "card_acc": 1.0,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 903.9125
+      },
+      {
+        "id": "seed23_run0.json_N3_turn26_P1",
+        "num_players": 3,
+        "turn": 26,
+        "n_correct": 13,
+        "card_acc": 0.8733333333333333,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 5755.475
+      },
+      {
+        "id": "seed1_run0.json_N3_turn9_P2",
+        "num_players": 3,
+        "turn": 9,
+        "n_correct": 1,
+        "card_acc": 0.47541666666666665,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 8385.73125
+      },
+      {
+        "id": "seed5_run0.json_N4_turn43_P3",
+        "num_players": 4,
+        "turn": 43,
+        "n_correct": 2,
+        "card_acc": 0.47109375,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 7536.8875
+      },
+      {
+        "id": "seed7_run0.json_N4_turn43_P2",
+        "num_players": 4,
+        "turn": 43,
+        "n_correct": 0,
+        "card_acc": 0.407421875,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 7496.175
+      },
+      {
+        "id": "seed3_run0.json_N4_turn15_P0",
+        "num_players": 4,
+        "turn": 15,
+        "n_correct": 106,
+        "card_acc": 0.949609375,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 6710.41875
+      },
+      {
+        "id": "seed23_run0.json_N4_turn21_P3",
+        "num_players": 4,
+        "turn": 21,
+        "n_correct": 5,
+        "card_acc": 0.630078125,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 7437.1875
+      },
+      {
+        "id": "seed19_run0.json_N4_turn0_P3",
+        "num_players": 4,
+        "turn": 0,
+        "n_correct": 160,
+        "card_acc": 1.0,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 1136.525
+      },
+      {
+        "id": "seed7_run0.json_N4_turn52_P0",
+        "num_players": 4,
+        "turn": 52,
+        "n_correct": 17,
+        "card_acc": 0.78984375,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 8063.84375
+      },
+      {
+        "id": "seed13_run0.json_N4_turn36_P1",
+        "num_players": 4,
+        "turn": 36,
+        "n_correct": 5,
+        "card_acc": 0.486328125,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 9174.81875
+      },
+      {
+        "id": "seed13_run0.json_N5_turn35_P3",
+        "num_players": 5,
+        "turn": 35,
+        "n_correct": 17,
+        "card_acc": 0.795,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 8068.3125
+      },
+      {
+        "id": "seed1_run0.json_N5_turn0_P4",
+        "num_players": 5,
+        "turn": 0,
+        "n_correct": 160,
+        "card_acc": 1.0,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 1188.4875
+      },
+      {
+        "id": "seed7_run0.json_N5_turn9_P4",
+        "num_players": 5,
+        "turn": 9,
+        "n_correct": 0,
+        "card_acc": 0.540625,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 7081.025
+      },
+      {
+        "id": "seed1_run0.json_N5_turn0_P2",
+        "num_players": 5,
+        "turn": 0,
+        "n_correct": 160,
+        "card_acc": 1.0,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 1284.5125
+      },
+      {
+        "id": "seed7_run0.json_N5_turn34_P4",
+        "num_players": 5,
+        "turn": 34,
+        "n_correct": 20,
+        "card_acc": 0.7759375,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 8863.225
+      },
+      {
+        "id": "seed7_run0.json_N5_turn13_P3",
+        "num_players": 5,
+        "turn": 13,
+        "n_correct": 0,
+        "card_acc": 0.5046875,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 9024.41875
+      },
+      {
+        "id": "seed7_run0.json_N5_turn26_P1",
+        "num_players": 5,
+        "turn": 26,
+        "n_correct": 5,
+        "card_acc": 0.635,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 8423.7875
+      },
+      {
+        "id": "seed11_run0.json_N5_turn24_P3",
+        "num_players": 5,
+        "turn": 24,
+        "n_correct": 0,
+        "card_acc": 0.404375,
+        "parse_rate": 1.0,
+        "trunc_rate": 0.0,
+        "mean_gen_tokens": 9532.4375
+      }
+    ]
+  }
+}

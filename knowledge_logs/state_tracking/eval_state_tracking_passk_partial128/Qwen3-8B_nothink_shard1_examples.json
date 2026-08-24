@@ -1,0 +1,82 @@
+[
+  {
+    "id": "seed5_run0.json_N2_turn73_P1",
+    "completion": "Reasoning: The first action is a REVEAL_RANK by P1 on P0's card4 with value 2, touching index 4. This means P0's card4 has rank 2. Since it was touched, we set the rank to 2 in the POSS set and keep the color as RYGWB. The second action is a DISCARD by P0 at index 4 with drew=true, so card4 is removed and a new card is added at the end. The new card is \"XX|RYGWB12345\". No changes are made to the KNOWN values as per the NO-PROMOTION rule.\n\nJSON: {\"player+1\": {\"card0\": \"XX|RWB1345\", \"card1\": \"GX|G1345\", \"card2\": \"XX|RYWB1345\", \"card3\": \"XX|RYGWB1345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYWB1345\", \"card1\": \"XX|RYWB1345\", \"card2\": \"GX|G12345\", \"card3\": \"XX|RYWB12345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed5_run0.json_N2_turn73_P1",
+    "completion": "Reasoning: The first action is a REVEAL_RANK by P1 on P0's card4 with value \"2\", touching index 4. Since it's a rank reveal, we update P0's card4 to have rank \"2\" in KNOWN and set POSS to only include rank \"2\" while keeping the color possibilities. The second action is a DISCARD by P0 on index 4 with drew=true, so card4 is removed and a new card is added at the end. The new card is \"XX|RYGWB12345\".\nJSON: {\"player+1\": {\"card0\": \"XX|RWB1345\", \"card1\": \"GX|G1345\", \"card2\": \"XX|RYWB1345\", \"card3\": \"XX|RYGWB1345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYWB1345\", \"card1\": \"XX|RYWB1345\", \"card2\": \"GX|G12345\", \"card3\": \"XX|RYWB12345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed5_run0.json_N2_turn73_P1",
+    "completion": "Reasoning: The first action is a REVEAL_RANK by P1 on P0's card4 with value \"2\" and touched index 4. This means P0's card4 has rank 2. Since it was touched, we update P0's card4 to \"2X|RYGWB12345\" (KNOWN rank, POSS color remains unchanged). Then, P0 discards card4 (index 4) and drew a new card, so card4 is replaced with a new unknown card \"XX|RYGWB12345\". No changes are made to the belief state for P1 as the actions do not affect their hand.\nJSON: {\"player+1\": {\"card0\": \"XX|RWB1345\", \"card1\": \"GX|G1345\", \"card2\": \"XX|RYWB1345\", \"card3\": \"XX|RYGWB1345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYWB1345\", \"card1\": \"XX|RYWB1345\", \"card2\": \"GX|G12345\", \"card3\": \"XX|RYWB12345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed5_run0.json_N2_turn73_P1",
+    "completion": "Reasoning: P1 revealed rank 2 on P0's card4, which was touched, so P0's card4 is now known as \"X2|RYGWB12345\". Then P0 discarded card4, so it is removed. Since drew=true, a new card is added to P0's hand. The new card is \"XX|RYGWB12345\". For the rest of the cards, we only update based on the reveal, keeping the rest of the POSS set unchanged.\nJSON: {\"player+1\": {\"card0\": \"XX|RWB1345\", \"card1\": \"GX|G1345\", \"card2\": \"XX|RYWB1345\", \"card3\": \"XX|RYGWB1345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYWB1345\", \"card1\": \"XX|RYWB1345\", \"card2\": \"GX|G12345\", \"card3\": \"XX|RYWB12345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed5_run0.json_N2_turn73_P1",
+    "completion": "Reasoning: The first action is a REVEAL_RANK by P1 on P0's card4 with value 2, touching index 4. This means P0's card4 has rank 2. Since it was touched, we set the rank to 2 in the POSS set and keep the color possibilities. The second action is a DISCARD by P0 on index 4 with drew=true, so card4 is removed and a new card is added at the end. The new card is unknown, so it's \"XX|RYGWB12345\". No changes are made to the KNOWN values as per NO-PROMOTION rule.\n\nJSON: {\"player+1\": {\"card0\": \"XX|RWB1345\", \"card1\": \"GX|G1345\", \"card2\": \"XX|RYWB1345\", \"card3\": \"XX|RYGWB1345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYWB1345\", \"card1\": \"XX|RYWB1345\", \"card2\": \"GX|G12345\", \"card3\": \"XX|RYWB12345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed5_run0.json_N2_turn73_P1",
+    "completion": "Reasoning: P1 revealed rank 2 on P0's card4, which was touched, so P0's card4 is now known as \"X2|RYGWB12345\". Then P0 discarded card4, so it is removed from their hand. No changes are made to the other cards as no new information is revealed.\nJSON: {\"player+1\": {\"card0\": \"XX|RWB1345\", \"card1\": \"GX|G1345\", \"card2\": \"XX|RYWB1345\", \"card3\": \"XX|RYGWB1345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYWB1345\", \"card1\": \"XX|RYWB1345\", \"card2\": \"GX|G12345\", \"card3\": \"XX|RYWB12345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed5_run0.json_N2_turn73_P1",
+    "completion": "Reasoning: P1 revealed rank 2 on P0's card4, which was touched, so P0's card4 now has rank 2. Since P0 discarded card4 and drew a new card, card4 is replaced with a new unknown card. No changes to \"you\" as no actions affected your hand.\nJSON: {\"player+1\": {\"card0\": \"XX|RWB1345\", \"card1\": \"GX|G1345\", \"card2\": \"XX|RYWB1345\", \"card3\": \"XX|RYGWB1345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYWB1345\", \"card1\": \"XX|RYWB1345\", \"card2\": \"GX|G12345\", \"card3\": \"XX|RYWB12345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed5_run0.json_N2_turn73_P1",
+    "completion": "Reasoning: The first action is a REVEAL_RANK by P1 on P0's card4 with value 2, which touches index 4. This means P0's card4 has rank 2. Since the action is followed by a DISCARD on index 4 with drew=true, P0's hand shrinks and a new card is added. The new card is unknown. For P1's hand, no changes are needed as the action does not affect them. For the \"you\" player, no changes are needed as the action does not affect them.\n\nJSON: {\"player+1\": {\"card0\": \"XX|RWB1345\", \"card1\": \"GX|G1345\", \"card2\": \"XX|RYWB1345\", \"card3\": \"XX|RYGWB1345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYWB1345\", \"card1\": \"XX|RYWB1345\", \"card2\": \"GX|G12345\", \"card3\": \"XX|RYWB12345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed5_run0.json_N2_turn73_P1",
+    "completion": "Reasoning: P1 revealed rank 2 on P0's card4, which was touched. This means card4 in P0's hand at that moment had rank 2. Since it was discarded and drew a new card, P0's hand now has a new card. The rest of the cards in P0's hand remain unchanged except for the discarded card4. For the \"you\" player, no changes are needed as there are no actions affecting your hand.\nJSON: {\"player+1\": {\"card0\": \"XX|RWB1345\", \"card1\": \"GX|G1345\", \"card2\": \"XX|RYWB1345\", \"card3\": \"XX|RYGWB1345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYWB1345\", \"card1\": \"XX|RYWB1345\", \"card2\": \"GX|G12345\", \"card3\": \"XX|RYWB12345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed5_run0.json_N2_turn73_P1",
+    "completion": "Reasoning: P1 revealed rank 2 on P0's card4, which was touched. This means card4 in P0's hand at that moment had rank 2. Since it was discarded and drew a new card, P0's hand now has a new card at index4. The rest of the cards remain unchanged.\nJSON: {\"player+1\": {\"card0\": \"XX|RWB1345\", \"card1\": \"GX|G1345\", \"card2\": \"XX|RYWB1345\", \"card3\": \"XX|RYGWB1345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYWB1345\", \"card1\": \"XX|RYWB1345\", \"card2\": \"GX|G12345\", \"card3\": \"XX|RYWB12345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed5_run0.json_N2_turn73_P1",
+    "completion": "Reasoning: P1 revealed rank 2 on P0's card4, which was touched, so we set P0's card4 rank to 2. Then P0 discarded card4, so it is removed from their hand. Since P0 drew a new card, we add a new unknown card to their hand. No changes are made to the KNOWN values except for the revealed card.  \nJSON: {\"player+1\": {\"card0\": \"XX|RWB1345\", \"card1\": \"GX|G1345\", \"card2\": \"XX|RYWB1345\", \"card3\": \"XX|RYGWB1345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYWB1345\", \"card1\": \"XX|RYWB1345\", \"card2\": \"GX|G12345\", \"card3\": \"XX|RYWB12345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed5_run0.json_N2_turn73_P1",
+    "completion": "Reasoning: P1 revealed rank 2 on P0's card4, which was touched. This means card4 in P0's hand at that moment had rank 2. Since it was discarded and drew a new card, P0's hand now has a new card at index4. For the belief state, we update P0's card4 to \"XX|RYGWB2\" and add a new card at index4 with \"XX|RYGWB12345\". Other cards remain unchanged as no other reveals or actions affect them.\nJSON: {\"player+1\": {\"card0\": \"XX|RWB1345\", \"card1\": \"GX|G1345\", \"card2\": \"XX|RYWB1345\", \"card3\": \"XX|RYGWB1345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYWB1345\", \"card1\": \"XX|RYWB1345\", \"card2\": \"GX|G12345\", \"card3\": \"XX|RYWB12345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed5_run0.json_N2_turn73_P1",
+    "completion": "Reasoning: P1 revealed rank 2 on P0's card4, which was touched, so we set P0's card4 rank to 2. Then P0 discarded card4, which was touched, so we remove it from their hand and add a new card since drew=true. For the rest of the cards, we remove the value 2 from their POSS sets since it was not touched.\nJSON: {\"player+1\": {\"card0\": \"XX|RWB1345\", \"card1\": \"GX|G1345\", \"card2\": \"XX|RYWB1345\", \"card3\": \"XX|RYGWB1345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYWB1345\", \"card1\": \"XX|RYWB1345\", \"card2\": \"GX|G12345\", \"card3\": \"XX|RYWB12345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed5_run0.json_N2_turn73_P1",
+    "completion": "Reasoning: P1 revealed rank 2 on P0's card4, which was touched, so P0's card4 now has KNOWN rank 2. Since P0 discarded card4 and drew a new card, card4 is replaced with a new unknown card. No changes to \"you\" as no actions affected your hand.\nJSON: {\"player+1\": {\"card0\": \"XX|RWB1345\", \"card1\": \"GX|G1345\", \"card2\": \"XX|RYWB1345\", \"card3\": \"XX|RYGWB1345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYWB1345\", \"card1\": \"XX|RYWB1345\", \"card2\": \"GX|G12345\", \"card3\": \"XX|RYWB12345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed5_run0.json_N2_turn73_P1",
+    "completion": "Reasoning: The first action is a REVEAL_RANK by P1 on P0's card4 with value \"2\", which touches index 4. This means card4 of P0 has rank 2. Since the action is followed by a DISCARD of index 4 with drew=true, P0's hand shrinks and a new card is added at the end. The new card is unknown \"XX|RYGWB12345\". The rest of the cards remain unchanged as no other reveals or plays affect them.\nJSON: {\"player+1\": {\"card0\": \"XX|RWB1345\", \"card1\": \"GX|G1345\", \"card2\": \"XX|RYWB1345\", \"card3\": \"XX|RYGWB1345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYWB1345\", \"card1\": \"XX|RYWB1345\", \"card2\": \"GX|G12345\", \"card3\": \"XX|RYWB12345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed5_run0.json_N2_turn73_P1",
+    "completion": "Reasoning: The first action is a REVEAL_RANK by P1 on P0's card4 with value 2, which touches index 4. This means P0's card4 has rank 2. Since it was touched, we set the rank to 2 in the POSS set and keep the color as is. The second action is a DISCARD by P0 at index 4 with drew=true, so card4 is removed and a new card is added at the end. The new card is \"XX|RYGWB12345\".\n\nJSON: {\"player+1\": {\"card0\": \"XX|RWB1345\", \"card1\": \"GX|G1345\", \"card2\": \"XX|RYWB1345\", \"card3\": \"XX|RYGWB1345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYWB1345\", \"card1\": \"XX|RYWB1345\", \"card2\": \"GX|G12345\", \"card3\": \"XX|RYWB12345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed5_run0.json_N2_turn73_P1",
+    "completion": "Reasoning: P1 revealed rank 2 on P0's card4, which was touched. This means card4 in P0's hand at that moment had rank 2. Since it was discarded and drew a new card, P0's hand now has a new card at index4. For P1, card4 was not touched, so we remove rank 2 from its POSS set.  \nJSON: {\"player+1\": {\"card0\": \"XX|RWB1345\", \"card1\": \"GX|G1345\", \"card2\": \"XX|RYWB1345\", \"card3\": \"XX|RYGWB1345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYWB1345\", \"card1\": \"XX|RYWB1345\", \"card2\": \"GX|G12345\", \"card3\": \"XX|RYWB12345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed5_run0.json_N2_turn73_P1",
+    "completion": "Reasoning: P1 revealed rank 2 on P0's card4, which was touched, so P0's card4 is now known as \"X2|RYGWB12345\". Then P0 discarded card4, so it is removed from their hand. The rest of the cards remain unchanged.\nJSON: {\"player+1\": {\"card0\": \"XX|RWB1345\", \"card1\": \"GX|G1345\", \"card2\": \"XX|RYWB1345\", \"card3\": \"XX|RYGWB1345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYWB1345\", \"card1\": \"XX|RYWB1345\", \"card2\": \"GX|G12345\", \"card3\": \"XX|RYWB12345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed5_run0.json_N2_turn73_P1",
+    "completion": "Reasoning: The first action is a REVEAL_RANK by P1 on P0's card4 with value 2, which touches index 4. This means card4 in P0's hand has rank 2. Since it was touched, we set the rank to 2 and remove other ranks from the POSS set. The second action is a DISCARD by P0 on index 4, which removes that card from the hand. Since drew=true, a new card is added to the end. The new card is \"XX|RYGWB12345\".\n\nJSON: {\"player+1\": {\"card0\": \"XX|RWB1345\", \"card1\": \"GX|G1345\", \"card2\": \"XX|RYWB1345\", \"card3\": \"XX|RYGWB1345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYWB1345\", \"card1\": \"XX|RYWB1345\", \"card2\": \"GX|G12345\", \"card3\": \"XX|RYWB12345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed5_run0.json_N2_turn73_P1",
+    "completion": "Reasoning: The first action is a REVEAL_RANK by P1 on P0's card4 with value \"2\", which touches index 4. This means card4 in P0's hand has rank 2. Since the action is followed by a DISCARD of index 4 by P0 with drew=true, card4 is removed and a new card is added at the end. The new card is \"XX|RYGWB12345\" as per the rules. All other cards remain unchanged.\nJSON: {\"player+1\": {\"card0\": \"XX|RWB1345\", \"card1\": \"GX|G1345\", \"card2\": \"XX|RYWB1345\", \"card3\": \"XX|RYGWB1345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYWB1345\", \"card1\": \"XX|RYWB1345\", \"card2\": \"GX|G12345\", \"card3\": \"XX|RYWB12345\", \"card4\": \"XX|RYGWB12345\"}}"
+  }
+]

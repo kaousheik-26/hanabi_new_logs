@@ -1,0 +1,44 @@
+{
+  "model": "Mahesh111000/Anonyopus_Kaou12",
+  "thinking": "off",
+  "hybrid": false,
+  "n_samples": 8,
+  "stats": {
+    "core": {
+      "n_items": 50,
+      "mean_accuracy": 0.47,
+      "majority_vote@8": 0.5,
+      "pass@8": 0.92,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.07,
+      "mean_gen_tokens": 7382.4775
+    },
+    "hard": {
+      "n_items": 50,
+      "mean_accuracy": 0.3375,
+      "majority_vote@8": 0.38,
+      "pass@8": 0.74,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.115,
+      "mean_gen_tokens": 9317.6525
+    },
+    "recall": {
+      "n_items": 40,
+      "mean_accuracy": 0.51875,
+      "majority_vote@8": 0.5,
+      "pass@8": 0.725,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.0125,
+      "mean_gen_tokens": 1069.121875
+    },
+    "all": {
+      "n_items": 140,
+      "mean_accuracy": 0.43660714285714286,
+      "majority_vote@8": 0.45714285714285713,
+      "pass@8": 0.8,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.06964285714285715,
+      "mean_gen_tokens": 6269.7955357142855
+    }
+  }
+}

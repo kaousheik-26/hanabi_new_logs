@@ -1,0 +1,42 @@
+{
+  "model": "Qwen/Qwen3-14B",
+  "n_samples": 8,
+  "stats": {
+    "core": {
+      "n_items": 50,
+      "mean_accuracy": 0.78,
+      "majority_vote@8": 0.82,
+      "pass@8": 0.9,
+      "parse_rate": 0.9975,
+      "trunc_rate": 0.0,
+      "mean_gen_tokens": 2619.6025
+    },
+    "hard": {
+      "n_items": 50,
+      "mean_accuracy": 0.48,
+      "majority_vote@8": 0.46,
+      "pass@8": 0.8,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.0,
+      "mean_gen_tokens": 4621.6975
+    },
+    "recall": {
+      "n_items": 40,
+      "mean_accuracy": 0.715625,
+      "majority_vote@8": 0.75,
+      "pass@8": 0.875,
+      "parse_rate": 1.0,
+      "trunc_rate": 0.0,
+      "mean_gen_tokens": 758.41875
+    },
+    "all": {
+      "n_items": 140,
+      "mean_accuracy": 0.6544642857142857,
+      "majority_vote@8": 0.6714285714285714,
+      "pass@8": 0.8571428571428571,
+      "parse_rate": 0.9991071428571429,
+      "trunc_rate": 0.0,
+      "mean_gen_tokens": 2802.869642857143
+    }
+  }
+}

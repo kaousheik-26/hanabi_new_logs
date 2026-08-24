@@ -1,0 +1,90 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "per_count": 30,
+  "summary": {
+    "nothink": {
+      "2": {
+        "n": 30,
+        "exact_match": 0.03333333333333333,
+        "card_acc": 0.58,
+        "parse_rate": 1.0,
+        "truncated": 0.0,
+        "mean_gen_tokens": 233.13333333333333
+      },
+      "3": {
+        "n": 30,
+        "exact_match": 0.06666666666666667,
+        "card_acc": 0.5888888888888889,
+        "parse_rate": 1.0,
+        "truncated": 0.0,
+        "mean_gen_tokens": 322.3666666666667
+      },
+      "4": {
+        "n": 30,
+        "exact_match": 0.03333333333333333,
+        "card_acc": 0.5395833333333333,
+        "parse_rate": 1.0,
+        "truncated": 0.0,
+        "mean_gen_tokens": 353.9
+      },
+      "5": {
+        "n": 30,
+        "exact_match": 0.1,
+        "card_acc": 0.5726210350584308,
+        "parse_rate": 1.0,
+        "truncated": 0.0,
+        "mean_gen_tokens": 418.6666666666667
+      },
+      "all": {
+        "n": 120,
+        "exact_match": 0.058333333333333334,
+        "card_acc": 0.5691634773100055,
+        "parse_rate": 1.0,
+        "truncated": 0.0,
+        "mean_gen_tokens": 332.01666666666665
+      }
+    },
+    "think": {
+      "2": {
+        "n": 30,
+        "exact_match": 0.43333333333333335,
+        "card_acc": 0.82,
+        "parse_rate": 1.0,
+        "truncated": 0.0,
+        "mean_gen_tokens": 5563.066666666667
+      },
+      "3": {
+        "n": 30,
+        "exact_match": 0.4666666666666667,
+        "card_acc": 0.8666666666666667,
+        "parse_rate": 1.0,
+        "truncated": 0.0,
+        "mean_gen_tokens": 6665.433333333333
+      },
+      "4": {
+        "n": 30,
+        "exact_match": 0.2,
+        "card_acc": 0.71875,
+        "parse_rate": 1.0,
+        "truncated": 0.0,
+        "mean_gen_tokens": 8118.233333333334
+      },
+      "5": {
+        "n": 30,
+        "exact_match": 0.2,
+        "card_acc": 0.6994991652754591,
+        "parse_rate": 1.0,
+        "truncated": 0.0,
+        "mean_gen_tokens": 7480.633333333333
+      },
+      "all": {
+        "n": 120,
+        "exact_match": 0.325,
+        "card_acc": 0.7654455986878076,
+        "parse_rate": 1.0,
+        "truncated": 0.0,
+        "mean_gen_tokens": 6956.841666666666
+      }
+    }
+  }
+}

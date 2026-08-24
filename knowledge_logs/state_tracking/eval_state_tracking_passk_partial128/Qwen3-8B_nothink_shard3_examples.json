@@ -1,0 +1,82 @@
+[
+  {
+    "id": "seed23_run0.json_N2_turn35_P1",
+    "completion": "Reasoning: P1 played card4 (X2|RYGWB2) and drew a new card. P0 discarded card4 (XX|RYGWB1345) and drew a new card. The belief state updates to reflect these changes, removing the played and discarded cards and adding new unknown cards where applicable.\nJSON: {\"player+1\": {\"card0\": \"R5|R5\", \"card1\": \"X5|YGW5\", \"card2\": \"XX|RYGW12345\", \"card3\": \"XX|RYGW12345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYWB34\", \"card1\": \"X5|RYGWB5\", \"card2\": \"XX|RYGWB1345\", \"card3\": \"XX|RYGWB1345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed23_run0.json_N2_turn35_P1",
+    "completion": "Reasoning: P1 played card4 (X2|RYGWB2) and drew a new card. P0 discarded card4 (XX|RYGWB1345) and drew a new card. The belief state updates accordingly with the played and discarded cards removed, and new cards added.\nJSON: {\"player+1\": {\"card0\": \"R5|R5\", \"card1\": \"X5|YGW5\", \"card2\": \"XX|RYGW12345\", \"card3\": \"XX|RYGW12345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYWB34\", \"card1\": \"X5|RYGWB5\", \"card2\": \"XX|RYGWB1345\", \"card3\": \"XX|RYGWB1345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed23_run0.json_N2_turn35_P1",
+    "completion": "Reasoning: P1 played card4 (X2|RYGWB2) and drew a new card. P0 discarded card4 (XX|RYGWB1345) and drew a new card. The belief state updates accordingly with the played and discarded cards removed and new cards added.\nJSON: {\"player+1\": {\"card0\": \"R5|R5\", \"card1\": \"X5|YGW5\", \"card2\": \"XX|RYGW12345\", \"card3\": \"XX|RYGW12345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYWB34\", \"card1\": \"X5|RYGWB5\", \"card2\": \"XX|RYGWB1345\", \"card3\": \"XX|RYGWB1345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed23_run0.json_N2_turn35_P1",
+    "completion": "Reasoning: P1 played card4 (X2|RYGWB2) and drew a new card. P0 discarded card4 (XX|RYGWB1345) and drew a new card. The belief state updates to reflect the play and discard, removing the played/discarded card and adding a new unknown card where applicable.\nJSON: {\"player+1\": {\"card0\": \"R5|R5\", \"card1\": \"X5|YGW5\", \"card2\": \"XX|RYGW12345\", \"card3\": \"XX|RYGW12345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYWB34\", \"card1\": \"X5|RYGWB5\", \"card2\": \"XX|RYGWB1345\", \"card3\": \"XX|RYGWB1345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed23_run0.json_N2_turn35_P1",
+    "completion": "Reasoning: P1 played card4 (X2|RYGWB2) and drew a new card. Since it was played, it is removed from the hand. P0 discarded card4 (XX|RYGWB1345) and drew a new card, so it is also removed. The new cards are added to the end of the hand. The belief state is updated accordingly.\nJSON: {\"player+1\": {\"card0\": \"R5|R5\", \"card1\": \"X5|YGW5\", \"card2\": \"XX|RYGW12345\", \"card3\": \"XX|RYGW12345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYWB34\", \"card1\": \"X5|RYGWB5\", \"card2\": \"XX|RYGWB1345\", \"card3\": \"XX|RYGWB1345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed23_run0.json_N2_turn35_P1",
+    "completion": "Reasoning: P1 played card4 (X2|RYGWB2) and drew a new card. P0 discarded card4 (XX|RYGWB1345) and drew a new card. The belief state updates by removing the played and discarded cards, and adding new unknown cards where applicable.\nJSON: {\"player+1\": {\"card0\": \"R5|R5\", \"card1\": \"X5|YGW5\", \"card2\": \"XX|RYGW12345\", \"card3\": \"XX|RYGW12345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYWB34\", \"card1\": \"X5|RYGWB5\", \"card2\": \"XX|RYGWB1345\", \"card3\": \"XX|RYGWB1345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed23_run0.json_N2_turn35_P1",
+    "completion": "Reasoning: P1 played card4 (X2|RYGWB2) and drew a new card. P0 discarded card4 (XX|RYGWB1345) and drew a new card. The belief state updates by removing the played/discarded card and adding a new unknown card where applicable.\nJSON: {\"player+1\": {\"card0\": \"R5|R5\", \"card1\": \"X5|YGW5\", \"card2\": \"XX|RYGW12345\", \"card3\": \"XX|RYGW12345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYWB34\", \"card1\": \"X5|RYGWB5\", \"card2\": \"XX|RYGWB1345\", \"card3\": \"XX|RYGWB1345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed23_run0.json_N2_turn35_P1",
+    "completion": "Reasoning: P1 played card4 (X2|RYGWB2) and drew a new card. P0 discarded card4 (XX|RYGWB1345) and drew a new card. The belief state updates accordingly with the played and discarded cards removed, and new cards added.\nJSON: {\"player+1\": {\"card0\": \"R5|R5\", \"card1\": \"X5|YGW5\", \"card2\": \"XX|RYGW12345\", \"card3\": \"XX|RYGW12345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYWB34\", \"card1\": \"X5|RYGWB5\", \"card2\": \"XX|RYGWB1345\", \"card3\": \"XX|RYGWB1345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed13_run0.json_N3_turn0_P2",
+    "completion": "Reasoning: No actions were performed, so the belief state remains unchanged.\nJSON: {\"player+1\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}, \"player+2\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed13_run0.json_N3_turn0_P2",
+    "completion": "Reasoning: No actions were performed, so the belief state remains unchanged.\nJSON: {\"player+1\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}, \"player+2\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed13_run0.json_N3_turn0_P2",
+    "completion": "Reasoning: No actions were provided to update the belief state, so it remains unchanged.\nJSON: {\"player+1\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}, \"player+2\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed13_run0.json_N3_turn0_P2",
+    "completion": "Reasoning: No actions were performed, so the belief state remains unchanged.\nJSON: {\"player+1\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}, \"player+2\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed13_run0.json_N3_turn0_P2",
+    "completion": "Reasoning: No actions were performed, so the belief state remains unchanged.\nJSON: {\"player+1\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}, \"player+2\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed13_run0.json_N3_turn0_P2",
+    "completion": "Reasoning: No actions were performed, so the belief state remains unchanged.\nJSON: {\"player+1\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}, \"player+2\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed13_run0.json_N3_turn0_P2",
+    "completion": "Reasoning: No actions were performed, so the belief state remains unchanged.\nJSON: {\"player+1\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}, \"player+2\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed13_run0.json_N3_turn0_P2",
+    "completion": "Reasoning: No actions were performed, so the belief state remains unchanged.\nJSON: {\"player+1\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}, \"player+2\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed13_run0.json_N3_turn0_P2",
+    "completion": "Reasoning: No actions were performed, so the belief state remains unchanged.\nJSON: {\"player+1\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}, \"player+2\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed13_run0.json_N3_turn0_P2",
+    "completion": "Reasoning: No actions were provided to update the belief state, so it remains unchanged.\nJSON: {\"player+1\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}, \"player+2\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed13_run0.json_N3_turn0_P2",
+    "completion": "Reasoning: No actions were performed, so the belief state remains unchanged.\nJSON: {\"player+1\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}, \"player+2\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}}"
+  },
+  {
+    "id": "seed13_run0.json_N3_turn0_P2",
+    "completion": "Reasoning: No actions were provided to update the belief state, so it remains unchanged.\nJSON: {\"player+1\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}, \"player+2\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}, \"you\": {\"card0\": \"XX|RYGWB12345\", \"card1\": \"XX|RYGWB12345\", \"card2\": \"XX|RYGWB12345\", \"card3\": \"XX|RYGWB12345\", \"card4\": \"XX|RYGWB12345\"}}"
+  }
+]
